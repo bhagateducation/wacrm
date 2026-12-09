@@ -54,7 +54,7 @@
     "linkify-react": "^4.4.0",
     "linkifyjs": "^4.4.0",
     "lucide-react": "^1.70.0",
-    "next": "16.3.8",
+    "next": "16.5.1",
     "next-intl": "^4.14.9",
     "opus-recorder": "^8.0.5",
     "react": "19.2.4",
@@ -80,6 +80,7 @@
   },
   "overrides": {
     "postcss": "^8.5.10",
+    "eslint-plugin-react-hooks": "7.0.1",
     "ip-address": "^10.7.1",
     "fast-uri": "^3.1.8",
     "hono": "^4.13.5",
